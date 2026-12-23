@@ -16,7 +16,7 @@ void BSort(int *a, int n){
 
 int main(){
     int i;
-    int a[] = {50,40,30,20,10}; //Worst Case
+    int a[] = {50,40,30,20,10}; //O(n^2)
     BSort(a,5); //Bsort(name_of_the_array, no_of_elements)
     for(i=0;i<5;i++){
         printf("%d ",a[i]);
