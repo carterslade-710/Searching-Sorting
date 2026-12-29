@@ -27,3 +27,4 @@ int main(){
     return 0;
 }
 
+//O(n^2) - for Best, Worst and Average
