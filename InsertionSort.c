@@ -22,3 +22,6 @@ int main(void){
         printf("%d ",numbers[i]);
     }
 }
+
+//O(n) - Best Case
+//O(n^2) - Worst and Average Cases
