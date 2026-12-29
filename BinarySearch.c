@@ -2,6 +2,9 @@
 #include<stdio.h>
 
 int BS(int *a,int i,int j,int x){
+    if(i>j){
+        return -1;
+    }
     if(i==j){
         if(a[i]==x){
             return i;
