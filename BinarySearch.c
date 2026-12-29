@@ -26,3 +26,6 @@ int main(){
     printf("position of the key is %d in the array\n",BS(track,0,8,68));
     return 0;
 }
+
+//O(1) - Best Case
+//O(logn) - Worst and Average Cases
