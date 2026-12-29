@@ -23,3 +23,6 @@ int main(){
     }
 return 0;
 }
+
+//O(n) - Best Case
+//O(n^2) - Worst and Average Cases
